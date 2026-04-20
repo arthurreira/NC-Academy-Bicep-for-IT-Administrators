@@ -1,0 +1,6 @@
+# Azure Bicep compiled ARM templates
+*.json
+!bicepconfig.json
+
+# Deployment outputs
+deployment-output.json
